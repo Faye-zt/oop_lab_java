@@ -1,0 +1,8 @@
+Hello world! This is a simple test file.
+It contains multiple words, some with punctuation: like "hello", 'world', and numbers like 123 or 45.67.
+Also, there are repeated words — for example: test, TEST, and Test.
+Special characters: @#$%^&*() should not be counted as words.
+But acronyms like U.S.A. or e-mail might be considered as one word in some definitions.
+However, for this basic counting, we'll split by non-letter characters.
+
+The end.
