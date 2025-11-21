@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Test {
-    private static final HashMap<Account> accounts = new HashMap();
+    /*private static final HashMap<Account> accounts = new HashMap();
 
     public static void createAccount(int id, String name, double balance){
         Account account = new Account(id, name, balance);
@@ -13,5 +13,5 @@ public class Test {
 
     public static void checkBalance(int id){
 
-    }
+    }*/
 }
