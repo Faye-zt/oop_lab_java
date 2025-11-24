@@ -1,1 +1,2 @@
-001,java,zhang,3
+001,java,zhang,2
+002,sql,li,3

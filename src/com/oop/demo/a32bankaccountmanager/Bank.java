@@ -33,7 +33,8 @@ public class Bank {
             oos.writeObject(accounts);
             System.out.println("数据已保存。");
         } catch (IOException e) {
-            System.out.println("数据保存失败。");
+            System.out.println("数据保存失败。" + e.getMessage());
+            throw e;
         }
     }
 
